@@ -1,6 +1,6 @@
 Welcome to the event.zas wiki!
 
-Demo Access
+_Demo Access_
 
 superadmin@demo.com demopass
 
