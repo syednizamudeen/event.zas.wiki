@@ -3,3 +3,22 @@ Create Model
 Create Controller
 
 Using Composer
+
+# Setup Role to user When you don't have GUI
+
+### using artisan and run below commands
+
+`$ php artisan permission:create-role super-admin web
+$ php artisan permission:create-role admin web
+$ php artisan permission:create-role visitor web
+$ php artisan permission:create-role vendor web
+$ php artisan permission:create-permission "Administer roles & permissions" web
+$ php artisan permission:create-permission "view services" web
+$ php artisan permission:create-permission "edit services" web
+$ php artisan permission:create-permission "add services" web
+$ php artisan permission:create-permission "delete services" web
+$ php artisan tinker
+>>> $user = \App\User::find(5);
+>>> $user->assignRole('super-admin');
+>>> $user->givePermissionTo('Administer roles & permissions', 'view services','edit services','add services','delete services');
+>>>exit`
