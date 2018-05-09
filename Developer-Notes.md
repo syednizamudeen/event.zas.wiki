@@ -2,7 +2,13 @@ Create Model
 
 Create Controller
 
-Using Composer
+# Using Composer
+
+For first time
+`composer install`
+
+Check for Updates and Install
+`composer update`
 
 # Setup Role to user When you don't have GUI
 
