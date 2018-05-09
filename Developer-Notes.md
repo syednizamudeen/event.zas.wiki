@@ -5,17 +5,18 @@ Create Controller
 # Using Composer
 
 For first time
-`composer install`
+
+`$ composer install`
 
 Check for Updates and Install
-`composer update`
+
+`$ composer update`
 
 # Setup Role to user When you don't have GUI
 
 ### using artisan and run below commands
 
 `$ php artisan permission:create-role super-admin web`
-
 `$ php artisan permission:create-role admin web`
 
 `$ php artisan permission:create-role visitor web`
