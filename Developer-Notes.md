@@ -17,6 +17,7 @@ Check for Updates and Install
 ### using artisan and run below commands
 
 `$ php artisan permission:create-role super-admin web`
+
 `$ php artisan permission:create-role admin web`
 
 `$ php artisan permission:create-role visitor web`
