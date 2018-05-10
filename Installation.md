@@ -1,6 +1,6 @@
 # Installation using github
 
-## Step 1:
+### Step 1:
 
 Clone Repository
 
