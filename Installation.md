@@ -3,23 +3,25 @@
 ## Step 1:
 
 Clone Repository
+
 `git clone <repo link>`
-## Step 2:
+### Step 2:
 copy .env.example to .env and update database details
 
-## Step 3:
+### Step 3:
 Install Plugins required by application using Package Manager
+
 `composer install`
 
-## Step 4:
+### Step 4:
 `php artisan key:generate`
 
-## Step 5:
+### Step 5:
 Create Database and run migration
+
 `php artisan migrate`
 
-## Step 6:
+### Step 6:
 Application ready for use
-`php artisan serve`
 
-Installation using Composer
+`php artisan serve`
