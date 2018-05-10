@@ -1,6 +1,17 @@
-Create Model
+# Create Controller
+`php artisan make:controller PagesController --resource`
 
-Create Controller
+# Create Model
+`php artisan make:model Page -m`
+
+# Run Migration
+`php artisan migrate`
+
+# Show list of available routes
+`php artisan route:list`
+
+# Create Authentication
+`php artisan make:auth`
 
 # Using Composer
 
