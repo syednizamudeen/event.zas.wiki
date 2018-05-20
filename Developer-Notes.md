@@ -19,6 +19,10 @@ For first time
 
 `$ composer install`
 
+Install Specific Version of Package
+
+`composer require <package dir>/<package name>:0.0.*`
+
 Check for Updates and Install
 
 `$ composer update`
