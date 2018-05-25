@@ -4,6 +4,9 @@
 # Create Model
 `php artisan make:model Page -m`
 
+# Create Blank Migration
+`php artisan make:migration create_users_table`
+
 # Run Migration
 `php artisan migrate`
 
