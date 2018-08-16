@@ -61,3 +61,13 @@ Check for Updates and Install
 `>>> $user->givePermissionTo('Administer roles & permissions', 'view services','edit services','add services','delete services');`
 
 `>>>exit`
+
+***
+
+# In case `env` always returns null
+
+Laravel cache your configuration files so the execution become faster. So everytime when you change the configuration files on server, you should clear the cache.
+You should clear your configuration cache by executing following commands in the same order
+
+`php artisan config:cache`
+`php artisan config:clear`
