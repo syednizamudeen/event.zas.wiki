@@ -70,4 +70,5 @@ Laravel cache your configuration files so the execution become faster. So everyt
 You should clear your configuration cache by executing following commands in the same order
 
 `php artisan config:cache`
+
 `php artisan config:clear`
