@@ -22,6 +22,11 @@ Create Database and run migration
 `php artisan migrate`
 
 ### Step 6:
+Create Symlinks to storage folder
+
+`php artisan storage:link`
+
+### Step 7:
 Application ready for use
 
 `php artisan serve`
