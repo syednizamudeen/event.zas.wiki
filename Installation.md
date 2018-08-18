@@ -19,6 +19,8 @@ Install Plugins required by application using Package Manager
 ### Step 5:
 Create Database and run migration
 
+`mysql> create database <Database Name>;`
+
 `php artisan migrate`
 
 ### Step 6:
