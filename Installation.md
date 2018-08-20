@@ -7,6 +7,7 @@ Clone Repository
 `git clone <repo link>`
 ### Step 2:
 `cd <project folder name>` 
+
 copy `.env.example` to `.env` and enter necessary configurations including database detail
 
 ### Step 3:
