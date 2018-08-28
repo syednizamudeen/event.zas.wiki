@@ -72,3 +72,9 @@ You should clear your configuration cache by executing following commands in the
 `php artisan config:cache`
 
 `php artisan config:clear`
+
+# Access Permission Issue like Settings saved in DB but allowing user to access link
+
+If you manipulate permission/role data directly in the database, then you will not see the changes reflected in the application unless you manually reset the cache.
+
+`php artisan cache:forget spatie.permission.cache`
