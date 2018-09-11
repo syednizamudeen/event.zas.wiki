@@ -1,2 +1,2 @@
-# command to echo laravel version
+### command to echo laravel version
 `php artisan --version`
