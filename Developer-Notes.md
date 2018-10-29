@@ -24,7 +24,7 @@ For first time
 
 Install Specific Version of Package
 
-`composer require <package dir>/<package name>:0.0.*`
+`$ composer require <package dir>/<package name>:0.0.*`
 
 Check for Updates and Install
 
@@ -32,7 +32,7 @@ Check for Updates and Install
 
 Uninstall / Remove package
 
-`composer remove <package dir>/<package name>`
+`$ composer remove <package dir>/<package name>`
 
 _You can also modify your `composer.json` to get rid of what you don't want and run `composer update`_
 
