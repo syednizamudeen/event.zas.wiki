@@ -30,6 +30,12 @@ Check for Updates and Install
 
 `$ composer update`
 
+Uninstall / Remove package
+
+`composer remove <package dir>/<package name>`
+
+_You can also modify your `composer.json` to get rid of what you don't want and run `composer update`_
+
 # Setup Role to user When you don't have GUI
 
 ### using artisan and run below commands
