@@ -31,6 +31,11 @@ Create Symlinks to storage folder
 `php artisan storage:link`
 
 ### Step 7:
+Create Public & Private keys for API
+
+`php artisan passport:install`
+
+### Step 8:
 Application ready for use
 
 `php artisan serve`
