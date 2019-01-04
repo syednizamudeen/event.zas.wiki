@@ -38,4 +38,4 @@ Create Public & Private keys for API
 ### Step 8:
 Application ready for use
 
-`php artisan serve`
+`php artisan serve` OR `php artisan serve --host=some.other.domain --port=8001`
