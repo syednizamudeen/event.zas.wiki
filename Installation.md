@@ -6,9 +6,10 @@ Clone Repository
 
 `git clone <repo link>`
 ### Step 2:
-`cd <project folder name>` 
+`cd <project folder name>`
+`cp .env.example .env` _[or]_ `copy .env.example .env` 
 
-copy `.env.example` to `.env` and enter necessary configurations including database detail
+and enter necessary configurations including database detail
 
 ### Step 3:
 Install Plugins required by application using Package Manager
