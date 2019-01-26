@@ -1,5 +1,6 @@
 # Create Project
 `composer create-project --prefer-dist laravel/laravel event.zas`
+
 _via Composer_
 
 # Create Controller
