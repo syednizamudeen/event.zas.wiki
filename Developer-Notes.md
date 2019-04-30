@@ -9,7 +9,7 @@ _via Composer_
 # Create Model
 `php artisan make:model Page -m`
 
-`php artisan make:model Model/applicant -a`       
+`php artisan make:model Model/Page -a`       
 _Note: creates Controller, Model & Migration_
 
 # Create Blank Migration
