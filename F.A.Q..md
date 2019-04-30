@@ -27,6 +27,9 @@ _Source: https://stackoverflow.com/a/51988774_
 
 ### Seeding
 `php artisan make:seeder UsersTableSeeder`
+
 `php artisan db:seed`
+
 `php artisan db:seed --class=UsersTableSeeder`
+
 `php artisan migrate:refresh --seed`
