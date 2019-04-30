@@ -7,11 +7,10 @@
 ### include a library from node_modules
 Step 1: In the **webpack.mix.js**
 
-`    mix.scripts([`
+    `mix.scripts([`
         `'node_modules/bootstrap/dist/js/bootstrap.js',`
         `'node_modules/selectize/dist/js/selectize.js'`
     `],  'public/js/app.js')`
-
     `.styles([`
         `'node_modules/bootstrap/dist/css/bootstrap.css',`
         `'node_modules/selectize/dist/css/selectize.css',`
