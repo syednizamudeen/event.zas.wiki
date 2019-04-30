@@ -20,7 +20,8 @@ Step 2: `npm run dev` [OR] `npm run prod` [OR] `npm run watch`
 
 Step 3: **Import** in the view
 
-`<link rel="stylesheet" href="{{asset('css/app.css')}}">
-<script src="{{asset('js/app.js')}}"></script>`
+`<link rel="stylesheet" href="{{asset('css/app.css')}}">`
+
+`<script src="{{asset('js/app.js')}}"></script>`
 
 _Source: https://stackoverflow.com/a/51988774_
