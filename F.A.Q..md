@@ -4,7 +4,7 @@
 ### publishing the configuration script using the command line
 `php artisan vendor:publish`
 
-### include a library from node_modules
+### Include library from node_modules
 Step 1: In the **webpack.mix.js**
 
     mix.scripts([
