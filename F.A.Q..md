@@ -22,3 +22,5 @@ Step 3: **Import** in the view
 
 `<link rel="stylesheet" href="{{asset('css/app.css')}}">`
 `<script src="{{asset('js/app.js')}}"></script>`
+
+_Source: https://stackoverflow.com/a/51988774_
