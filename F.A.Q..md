@@ -5,7 +5,7 @@
 `php artisan vendor:publish`
 
 ### include a library from node_modules
-Step 1: In the `webpack.mix.js:`
+Step 1: In the **webpack.mix.js**
 `    mix.scripts([`
         `'node_modules/bootstrap/dist/js/bootstrap.js',`
         `'node_modules/selectize/dist/js/selectize.js'`
