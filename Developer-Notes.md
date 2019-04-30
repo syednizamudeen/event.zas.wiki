@@ -9,6 +9,9 @@ _via Composer_
 # Create Model
 `php artisan make:model Page -m`
 
+`php artisan make:model Model/applicant -a`       
+_Note: creates Controller, Model & Migration_
+
 # Create Blank Migration
 `php artisan make:migration create_users_table`
 
