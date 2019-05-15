@@ -8,6 +8,10 @@ _via Composer_
 
 # Create Model
 `php artisan make:model Page -m`
+* `-m`, `--migration` Create a new migration file for the model.
+* `-c`, `--controller` Create a new controller for the model.
+* `-r`, `--resource` Indicates if the generated controller should be a resource controller
+* `--help` you can see all the available options
 
 `php artisan make:model Model/Page -a`       
 _Note: creates Controller, Model & Migration_
