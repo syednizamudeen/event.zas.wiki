@@ -14,7 +14,7 @@ _via Composer_
 * `--help` you can see all the available options
 
 `php artisan make:model Model/Page -a`       
-_Note: creates Controller, Model & Migration_
+_Note: creates Controller, Model, Factory & Migration_
 
 # Create Blank Migration
 `php artisan make:migration create_users_table`
